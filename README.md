@@ -29,3 +29,7 @@ A cloud-first workflow for producing one original short-form video per day, pres
 Initial repository scaffold. No accounts, credentials, cloud resources, scheduled jobs, or social publishing connections have been configured by this repository yet.
 
 See [docs/architecture.md](docs/architecture.md) and [docs/setup-checklist.md](docs/setup-checklist.md).
+
+## Free cloud GPU pilot
+
+The laptop GPU is not required. Start with the [free cloud GPU plan](docs/free-cloud-gpu-plan.md) and run the [Kaggle GPU preflight notebook](notebooks/kaggle_free_gpu_preflight.ipynb). The preflight checks whether a free GPU is actually attached before any model download. Free GPU capacity is not guaranteed; jobs must pause rather than fall back to paid compute.
