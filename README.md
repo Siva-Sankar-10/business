@@ -40,3 +40,7 @@ The laptop GPU is not required. Start with the [free cloud GPU plan](docs/free-c
 A GitHub Actions workflow is now defined to run at 09:00 Asia/Kolkata and enqueue one job per local date in Supabase. It is idempotent and has no paid fallback. Follow [the automation setup guide](docs/automation-setup.md) to create the table and configure the two repository secrets. The workflow cannot create jobs until those user-owned Supabase setup steps are completed.
 
 This is queue automation only—not yet end-to-end video generation or social publishing.
+
+## Free Telugu demo renderer
+
+A manual GitHub Actions workflow now renders an original Telugu 9:16 motion-graphics sample with Telugu narration using Pillow, FFmpeg and eSpeak-NG—no API keys, GPU or paid credits required. See [the demo renderer guide](docs/demo-video-renderer.md). This is a rendering proof-of-concept, not yet an AI video-generation worker and not connected to the daily queue.
