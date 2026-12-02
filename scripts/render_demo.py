@@ -90,7 +90,7 @@ with tempfile.TemporaryDirectory(prefix="business-video-") as work:
             draw.rounded_rectangle((48, 54, 672, 1226), radius=34,
                                    outline=(100, 210, 235, 90), width=2,
                                    fill=(8, 20, 43, 120))
-            draw.text((78, 82), "BUSINESS  /  AUTOMATION", font=small,
+            draw.text((78, 82), "వ్యాపార ఆటోమేషన్", font=small,
                       fill=(110, 225, 235, 255))
             draw.rounded_rectangle((78, 160, 642, 170), radius=5, fill=(255, 255, 255, 40))
             progress = 78 + int(564 * ((scene_index + t) / len(SCENES)))
@@ -105,9 +105,9 @@ with tempfile.TemporaryDirectory(prefix="business-video-") as work:
             y = draw_center(draw, scene[0], 470, headline, (245, 250, 255, 255))
             y = draw_center(draw, scene[1], y+35, body, (190, 225, 238, 255))
             draw_center(draw, scene[2], y+22, body, (85, 230, 210, 255))
-            draw.text((78, 1110), "ఒరిజినల్ డెమో వీడియో  •  9:16", font=small,
+            draw.text((78, 1110), "అసలు డెమో వీడియో  |  9:16", font=small,
                       fill=(160, 185, 205, 255), language="te")
-            draw.text((78, 1160), "Review before publishing", font=small,
+            draw.text((78, 1160), "ప్రచురణకు ముందు సమీక్షించండి", font=small,
                       fill=(160, 185, 205, 255))
             frame_number = scene_index * int(FPS * 3.2) + frame_index
             im.save(frames / f"frame_{frame_number:04d}.png")
