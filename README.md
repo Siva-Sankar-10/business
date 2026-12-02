@@ -33,3 +33,10 @@ See [docs/architecture.md](docs/architecture.md) and [docs/setup-checklist.md](d
 ## Free cloud GPU pilot
 
 The laptop GPU is not required. Start with the [free cloud GPU plan](docs/free-cloud-gpu-plan.md) and run the [Kaggle GPU preflight notebook](notebooks/kaggle_free_gpu_preflight.ipynb). The preflight checks whether a free GPU is actually attached before any model download. Free GPU capacity is not guaranteed; jobs must pause rather than fall back to paid compute.
+
+
+## Daily queue automation (first working milestone)
+
+A GitHub Actions workflow is now defined to run at 09:00 Asia/Kolkata and enqueue one job per local date in Supabase. It is idempotent and has no paid fallback. Follow [the automation setup guide](docs/automation-setup.md) to create the table and configure the two repository secrets. The workflow cannot create jobs until those user-owned Supabase setup steps are completed.
+
+This is queue automation only—not yet end-to-end video generation or social publishing.
